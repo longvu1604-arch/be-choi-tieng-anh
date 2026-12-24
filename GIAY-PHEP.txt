@@ -1,4 +1,4 @@
-Hình trong svg/ và images.js: Microsoft Fluent Emoji, https://github.com/microsoft/fluentui-emoji
+Gấu và cảnh nền: Microsoft Fluent Emoji, https://github.com/microsoft/fluentui-emoji
 MIT License. Copyright (c) Microsoft Corporation.
     MIT License
 
@@ -23,3 +23,5 @@ MIT License. Copyright (c) Microsoft Corporation.
     SOFTWARE
 
 Giong doc va bai hat: Supertonic 3 (Supertone, OpenRAIL-M), Kyutai Pocket TTS (CC BY 4.0), Kokoro (Apache 2.0).
+
+Clip của các từ vựng: các tác giả trên Pexels, giấy phép Pexels (https://www.pexels.com/license/), đã cắt ngắn và thu nhỏ. Mã video: 1192119, 2351184, 3847942, 4016496, 4488344, 4648177, 4711930, 4820929, 4978257, 4978440, 5337108, 5601070, 5944793, 5944803, 6001288, 6098140, 6250122, 6250127, 6386613, 6435787, 6535488, 6591669, 6952530, 6975908, 7198803, 7218706, 7494694, 7505272, 7850718, 7953976, 8046147, 8160020, 8433815, 8471499, 8524154, 8554345, 8626650, 8731189, 8798391, 8901944, 8908333, 8910048, 8979136, 9389215, 10527193, 10565825, 10565881, 11157098, 11650608, 13729738, 13863533, 13945478, 14060323, 14863821, 15887293, 17274683, 17459489, 18226789, 18394332, 18452158, 19673858, 20485427, 20494747
